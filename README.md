@@ -21,8 +21,8 @@ Next.js 16, React 19, TypeScript, Tailwind CSS, Gemini 2.5 Flash, Supabase
 ## Getting started
 
 ```bash
-git clone https://github.com/kunal-shetty/ReadTheLabel.git
-cd ReadTheLabel
+git clone https://github.com/kunal-shetty/read-the-label.git
+cd read-the-label
 npm install
 ```
 
